@@ -1,0 +1,334 @@
+/* Import Google Fonts (Playfair Display & Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+
+/* ======================================================
+  VIBRANT & EARTHY COLOR PALETTE
+  ======================================================
+  - Primary: A lively, warm pink/coral
+  - Dark: A deep, elegant sage green
+  - Background: Warm, creamy off-white
+*/
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+  
+  --color-primary: #e58c8a; /* Lively warm pink/coral */
+  --color-primary-dark: #d17c7a; /* A darker shade for hover */
+  --color-dark: #3c4d43;       /* Deep, elegant sage green */
+  --color-text: #5c5555;       /* Soft dark grey text */
+  --color-light-bg: #fdfaf7;  /* Creamy, off-white background */
+  --color-border: #f0ebe5;     /* Soft border color */
+  --color-white: #ffffff;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-light-bg);
+  transition: background-color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-dark); /* Use the deep green for headings */
+}
+
+/* --------------- */
+/* Interactions: Links */
+/* --------------- */
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* --------------- */
+/* Header / Nav    */
+/* --------------- */
+.main-nav {
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  padding: 1rem 0;
+}
+
+.main-nav .navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.75rem;
+  color: var(--color-dark);
+}
+
+.main-nav .navbar-brand .logo-icon {
+  color: var(--color-primary);
+}
+
+.main-nav .nav-link {
+  color: var(--color-text);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link.active {
+  color: var(--color-primary);
+}
+
+.nav-cart {
+  font-size: 1.5rem;
+  position: relative;
+  color: var(--color-text);
+}
+
+.nav-cart:hover {
+  color: var(--color-primary);
+}
+
+.nav-cart .cart-count {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 50%;
+  padding: 0.15rem 0.45rem;
+}
+
+/* --------------- */
+/* Interactions: Buttons */
+/* --------------- */
+.btn {
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px; /* Rounded pill button */
+  transition: all 0.3s ease; /* Smooth transition for everything */
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  color: var(--color-white);
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.btn-outline-primary {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-outline-primary:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+
+/* --------------- */
+/* Hero Section    */
+/* --------------- */
+.hero-section {
+  padding: 5rem 0;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+.hero-section .text-primary {
+  color: var(--color-primary) !important;
+}
+
+.hero-section .hero-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.hero-section .stat-item strong {
+  font-size: 1.25rem;
+  color: var(--color-dark);
+  display: block;
+}
+
+.hero-section .hero-image-container {
+  position: relative;
+}
+
+.hero-section .hero-image {
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+
+/* --------------- */
+/* Info Cards      */
+/* --------------- */
+.info-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem; /* The rounded corners */
+  padding: 2rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+  height: 100%;
+  /* Added a smooth transition for hover */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Good Interaction: Lift card on hover */
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.info-card .icon-box {
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.services-section h5 {
+  font-size: 1.5rem;
+}
+
+/* --------------- */
+/* Footer          */
+/* --------------- */
+.main-footer {
+  background-color: var(--color-dark); /* Using the deep sage green */
+  color: #d1d8d4; /* Lighter text for dark green bg */
+  padding: 4rem 0 0 0;
+  margin-top: 5rem;
+}
+
+.main-footer .footer-logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.75rem;
+  color: var(--color-white);
+}
+.main-footer .footer-logo .logo-icon {
+  color: var(--color-primary);
+}
+
+.main-footer .social-icons a {
+  color: var(--color-white);
+  background-color: #53665c; /* Darker green */
+  font-size: 1rem;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 0.5rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.main-footer .social-icons a:hover {
+  background-color: var(--color-primary);
+  transform: scale(1.1); /* Interaction */
+}
+
+.main-footer .footer-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 1.5rem;
+}
+
+.main-footer .footer-links {
+  list-style: none;
+  padding: 0;
+}
+.main-footer .footer-links li {
+  margin-bottom: 0.75rem;
+}
+.main-footer .footer-links a {
+  color: #d1d8d4;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.main-footer .footer-links a:hover {
+  color: var(--color-white);
+}
+
+.main-footer .contact-info {
+  list-style: none;
+  padding: 0;
+}
+.main-footer .contact-info li {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+}
+.main-footer .contact-info .icon {
+  color: var(--color-white);
+  margin-right: 0.75rem;
+}
+
+.footer-bottom {
+  border-top: 1px solid #53665c; /* Darker green */
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #d1d8d4;
+}
+
+.footer-bottom .heart-icon {
+  color: var(--color-primary);
+}
+
+
+/* ======================================================
+  PRODUCT & CART STYLES
+  ======================================================
+*/
+.product-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+/* Good Interaction: Lift card on hover */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.07);
+}
+
+.product-card .card-img-top {
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.product-card .card-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.product-card .card-text {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
